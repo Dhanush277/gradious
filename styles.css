@@ -1,0 +1,12 @@
+body { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; }
+.quiz-card { backdrop-filter: blur(10px); background: rgba(255,255,255,0.9); }
+.btn-room { background: linear-gradient(45deg, #ff6b6b, #feca57); border: none; transition: all 0.3s; }
+.btn-room:hover { transform: scale(1.05); }
+.question-option { height: 80px; transition: all 0.3s; cursor: pointer; }
+.question-option:hover { transform: translateY(-5px); }
+.question-option.selected { border-color: #667eea !important; box-shadow: 0 0 20px rgba(102,126,234,0.5); }
+.leaderboard { max-height: 400px; overflow-y: auto; }
+.score-item { transition: all 0.3s; }
+.countdown { font-size: 2rem; font-weight: bold; color: #ff4757; }
+.live-indicator { animation: pulse 1s infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
